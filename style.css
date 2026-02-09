@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #ffe0f0);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+main {
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 40px 30px;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.heading {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.heading span {
+  color: #ff4081;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.subtitle span {
+  color: #00bcd4;
+}
+.app-container img {
+  width: 70px;
+  margin: 15px 0;
+}
+.progress-label {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background-color: #e0e0e0;
+  height: 26px;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.progress-value {
+  background-color: #00bcd4;
+  color: #fff;
+  height: 100%;
+  width: 66.66%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: width 0.3s ease-in-out;
+}
+
+.error-label {
+  color: #e53935;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+.goal-container {
+  display: flex;
+  align-items: center;
+  background-color: #fafafa;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 15px;
+  gap: 12px;
+}
+
+.custom-checkbox {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #888;
+  cursor: pointer;
+  transition: background-color 0.3s, border 0.3s;
+}
+
+.custom-checkbox:hover {
+  border-color: #00bcd4;
+}
+
+.goal-input {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: transparent;
+  color: #333;
+}
+
+.goal-input::placeholder {
+  color: #aaa;
+}
+
+.quote {
+  font-style: italic;
+  color: #666;
+  margin-top: 25px;
+  font-size: 1rem;
+}
+
+.made-with {
+  font-size: 0.85rem;
+  color: #999;
+  margin-top: 10px;
+}
+
+
+@media (max-width: 500px) {
+  main {
+    padding: 30px 20px;
+  }
+
+  .heading {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1.3rem;
+  }
+
+  .goal-input {
+    font-size: 0.95rem;
+  }
+}
